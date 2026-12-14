@@ -3,3 +3,7 @@ I am working on consistency
 I got me a dream so I got to achieve it.
 I had a mild headache today, I didn't do as much modules as I would have liked to.
 Currently at 12 of 28 in data modelling
+
+14/12/2026
+I did Data transformation which aims to shape , clean, refine
+Data cleaning and formatting for accuracy, reliability, interpretability
